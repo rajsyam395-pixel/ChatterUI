@@ -224,3 +224,9 @@
             free: '#19151F',
         },
     }
+        
+
+export const schemes = [
+    
+    zenoraMidnight,
+]
