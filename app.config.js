@@ -3,7 +3,7 @@ const DISTRIBUTION = process.env.EXPO_PUBLIC_DISTRIBUTION === 'googlePlay' ? 'go
 
 module.exports = {
     expo: {
-        name: IS_DEV ? 'ChatterUI (DEV)' : 'ChatterUI',
+        name: IS_DEV ? 'Zenora (DEV)' : 'Zenora',
         newArchEnabled: true,
         slug: 'ChatterUI',
         version: '0.11.0-beta2',
@@ -29,7 +29,7 @@ module.exports = {
                 monochromeImage: './assets/images/adaptive-icon-foreground.png',
                 backgroundColor: '#000',
             },
-            package: IS_DEV ? 'com.Vali98.ChatterUIDev' : 'com.Vali98.ChatterUI',
+            package: IS_DEV ? 'com.leo.zenora.dev' : 'com.leo.zenora',
             userInterfaceStyle: 'dark',
             blockedPermissions:
                 DISTRIBUTION === 'googlePlay' ? ['android.permission.SYSTEM_ALERT_WINDOW'] : [],
@@ -84,18 +84,18 @@ module.exports = {
                     'android:largeHeap': true,
                 },
             ],
-            ['@vali98/react-native-process-text', { label: 'Ask In ChatterUi' }],
+            ['@vali98/react-native-process-text', { label: 'Ask In Zenora' }],
             [
                 'expo-camera',
                 {
-                    cameraPermission: 'Allow ChatterUI to access your camera',
+                    cameraPermission: 'Allow Zenora to access your camera',
                 },
             ],
             ['expo-sqlite', { withSQLiteVecExtension: false }],
             [
                 'expo-image-picker',
                 {
-                    photosPermission: 'ChatterUI requires image permissions for vision models',
+                    photosPermission: 'Zenora requires image permissions for vision models',
                     colors: {
                         cropToolbarColor: '#000000',
                     },
@@ -111,7 +111,7 @@ module.exports = {
                 {
                     enableBackgroundPlayback: true,
                     recordAudioAndroid: true,
-                    microphonePermission: 'Allow ChatterUI to access your microphone',
+                    microphonePermission: 'Allow Zenora to access your microphone',
                 },
             ],
             'expo-localization',
@@ -146,3 +146,4 @@ module.exports = {
         },
     },
 }
+
